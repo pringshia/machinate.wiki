@@ -15,3 +15,5 @@ Features:
 ## Plotter - Build schemes
 
 Does this need to be it's own app? Is building a scheme a big need? Maybe visualizing is good enough, and that's just a feature within Mission Control?
+
+Auto-draw state machine/statecharts diagram.
