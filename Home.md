@@ -2,8 +2,9 @@
 
 #### Features
 - [ ] Build visualization / development tools
-- [ ] Story for using with React Router
+- [ ] Story for using with routing, i.e React Router
 - [ ] Story for building navigation bars easily
+- [ ] Story for using with forms, i.e. Formik
 
 #### Technical
 - [ ] Add integration tests with Cypress
