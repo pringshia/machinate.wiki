@@ -9,10 +9,9 @@ Features:
 - Ability to time-travel, snapshot states, visualize state changes, under state changes within the context of a scheme.
 
 Technical:
-- App is in an iframe. MC is in a sidebar to the right. Use postMessage to communicate with the global machinate object in the app.
-- Machinate app will need something to enable acceptance of postMessages. Maybe it will be built into the <Machinate /> component.
+- MCis in a full-height iframe, position:fixed via css as a sidebar. Use postMessage to communicate with the global machinate object in the app. https://gist.github.com/pbojinov/8965299
+- Machinate app will need something to enable acceptance of postMessages. Maybe it will be built into the `<Machinate />` component. Maybe you do something like `<Machinate plugins={[Inspector]} />` where the plugin defines that behavior on the parent frame, as well as the iframe.
 
-https://gist.github.com/pbojinov/8965299
 
 ## Plotter - Build schemes
 
