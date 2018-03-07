@@ -1,5 +1,6 @@
 Helper methods?
 
+```
 UsersList: scheme.Async() // scheme.Async() expands to ["Loaded", "Loading", "Error", "Unknown"]
 
 <States for="UsersList"
@@ -8,4 +9,4 @@ UsersList: scheme.Async() // scheme.Async() expands to ["Loaded", "Loading", "Er
    Error={...}
    Unknown={({TransitionAsync}) => <TransitionAsync with={Promise} />}
 />
-
+```
