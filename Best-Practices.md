@@ -16,3 +16,9 @@ UsersList: scheme.Async()
    Unknown={({Transition} => <Transition to="Loading" />}
 />
 ```
+
+```
+<State when="UsersList.Loaded">
+   {({data) => <div>Your username is {data.username}</div>}
+</State>
+```
