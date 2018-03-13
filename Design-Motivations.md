@@ -9,3 +9,12 @@ I also...
 - enjoy making up words like tinker-able
 
 Are you like me? Then `machinate` may be for you!
+
+---
+
+Here are a few design principles that the tool aims to follow:
+
+- Most UI state is tightly scoped, loosely coupled, and discrete. For example an app may have the following states:
+   - Authentication: User is logged in, User is logged out, The app hasn't read the cookies yet to figure out whether the user is logged in or out
+
+
