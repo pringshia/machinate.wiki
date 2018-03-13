@@ -14,7 +14,7 @@ Are you like me? Then `machinate` may be for you!
 
 Here are a few design principles that the tool aims to follow:
 
-- Most UI state is tightly scoped, loosely coupled, and discrete. For example an app may have the following states:
+- Most UI state is tightly scoped and discrete. Sometimes state is dependent on other states, and sometimes it bears no relationship. For example an app may have the following states:
    - Authentication: User is logged in, User is logged out, The app hasn't read the cookies yet to figure out whether the user is logged in or out
    - A user's post: The post is in view-mode. The post is in edit-mode where the user can update the text and save it.
    - A linechart on the page: Is showing the last 6m of data. Is showing the last 3m of data. Is showing the last 1m of data.
