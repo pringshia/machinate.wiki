@@ -5,7 +5,7 @@ I also...
 - want my app to behave predictably and reliably
 - want my app to be easy to reason about - both for new members on my project and for future-me a few months down the line
 - want debugging to be a cinch
-- enjoy tinkering, and want my app to be as tinker-able as possible
+- learn by tinkering, and want my app to be as tinker-able as possible
 - enjoy making up words like tinker-able
 
 Are you like me? Then `machinate` may be for you!
