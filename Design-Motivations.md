@@ -17,6 +17,8 @@ Here are a few design principles that the tool aims to follow:
 - Most UI state is tightly scoped, loosely coupled, and discrete. For example an app may have the following states:
    - Authentication: User is logged in, User is logged out, The app hasn't read the cookies yet to figure out whether the user is logged in or out
    - A user's post: The post is in view-mode. The post is in edit-mode where the user can update the text and save it.
+   - A linechart on the page: Is showing the last 6m of data. Is showing the last 3m of data. Is showing the last 1m of data.
    - Navigation Display: The user is on the Dashboard page. The user is on the About page. The user is on the Settings page.
+
 
 
