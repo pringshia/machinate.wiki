@@ -16,10 +16,10 @@ Let's start with a mockup and [an empty Sandbox](https://codesandbox.io/s/k9x2v4
 
 Let's first come up with a scheme. A scheme is a JS object defining the different buckets of state in your app. So we'll begin by identifying the different buckets.
 
-We first notice there are 3 different sections:
-1. Active States / Watch
-2. Externals / Blacklist
-3. Transitions
+We first notice there are 3 different sections in the layout:
+1. Active States / Watch (this section has to do with examining the state of the Machinate app)
+2. Externals / Blacklist (this section has to do with asynchronous/impure tasks triggered by a Machinate app)
+3. Transitions (this section has to do with overseeing/creating transitions that affect the Machinate app)
 
 
 
