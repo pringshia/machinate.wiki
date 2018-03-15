@@ -1,7 +1,5 @@
 ## Building tooling for Machinate (using Machinate!)
 
-I'm going to try something crazy and document the journey/process.
-
 One of the areas where I want Machinate to shine is in having a rich ecosystem of tooling. Here, I'm going to take a stab at building some tooling (a tool I'll call Inspector), but I'll build that tool using Machinate as well. 
 
 This should be a fun experiment in [dogfooding](https://en.wikipedia.org/wiki/Eating_your_own_dog_food), and will put the framework fully to the test. In Machinate I trust!
