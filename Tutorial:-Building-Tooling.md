@@ -10,7 +10,7 @@ This should be a fun experiment in [dogfooding](https://en.wikipedia.org/wiki/Ea
 
 ## Deriving states
 
-Let's start with a mockup:
-
+Let's start with a mockup and [an empty Sandbox](https://codesandbox.io/s/k9x2v4xw83):
 
 ![Inspector mockup](https://file-njmzpttzbp.now.sh/)
+
