@@ -16,8 +16,10 @@ Let's start with a mockup and [an empty Sandbox](https://codesandbox.io/s/k9x2v4
 
 Let's first come up with a scheme. A scheme is a JS object defining the different buckets of state in your app. So we'll begin by identifying the different buckets.
 
-1. We have three sections, one that pertains to "States", one that pertains to "External", and one that pertains to "Transitions"
-2. 
+We first notice there are 3 different sections:
+1. Active States / Watch
+2. Externals / Blacklist
+3. Transitions
 
 
 
