@@ -23,11 +23,13 @@ For items 1 and 2, we notice that only one is visible at a time. Let's model tha
 
 ```jsx
 const scheme = {
-   "SectionState": ["ActiveStates", "Watch"],
-   "SectionExternals": ["Externals", "Blacklist"],
-   "SectionTransitions": ["State"]
+   "State": ["ActiveStates", "Watch"],
+   "Externals": ["List", "Blacklist"],
+   "Transitions": ["State"]
 }
 ```
+
+Naming these is kind of a subjective art. Here I choose to give Transitions just a single state. Wasn't sure what to call that single State since it doesn't really change, so just called it State for now.
 
 
 
