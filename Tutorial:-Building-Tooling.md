@@ -73,5 +73,6 @@ With the `<States />` component, you provide an `of` property that refers to a d
 
 This is good practice and enforces you to consider all parts of your applications states and describe behavior for all of them. 
 
-Here is what we have so far: 
+Here is what we have so far: [Basic set up](https://codesandbox.io/s/xlvkj3q71w)
+
 Here is machinate warning you if you leave one of the states out: 
