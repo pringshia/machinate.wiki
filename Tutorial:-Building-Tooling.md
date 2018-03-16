@@ -75,8 +75,8 @@ With the `<States />` component, you provide an `of` property that refers to a d
 
 This is good practice and enforces you to consider all parts of your applications states and describe behavior for all of them. 
 
-Here is what we have so far: [Basic set up](https://codesandbox.io/s/xlvkj3q71w). Notice how Machinate automatically displays what's in the ActiveStates prop since we set that in the initial state. Try playing around with the initial state and changing it to `StatesView: "Watch",`. Note how the app automatically reflects that change when it reloads.
+Here is what we have so far: [Sandbox: Basic set up](https://codesandbox.io/s/xlvkj3q71w). Notice how Machinate automatically displays what's in the ActiveStates prop since we set that in the initial state. Try playing around with the initial state and changing it to `StatesView: "Watch",`. Note how the app automatically reflects that change when it reloads.
 
-Here is machinate warning you if you leave one of the states out: [Missing state prop](https://codesandbox.io/s/k297jwvy5o)
+Here is machinate warning you if you leave one of the states out: [Sandbox: Missing state prop](https://codesandbox.io/s/k297jwvy5o)
 
 
