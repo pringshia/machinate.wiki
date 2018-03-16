@@ -29,7 +29,34 @@ const scheme = {
 }
 ```
 
-Naming these is kind of a subjective art. Here I choose to give Transitions just a single state. Wasn't sure what to call that single State since it doesn't really change, so just called it State for now.
+Some Machinate terminology, the keys in the object above are called the "domain" and the values in array are called "states". A domain contains one or more states that are orthogonal, meaning they are mutually exclusive. Only one state per domain can be active at a time. A domain either has one active state, or the domain does not exist at all.
 
+Naming these is kind of subjective. Defining them is also a bit of an art, not unlike deciding what is a Component in your React app and what isn't. Here I choose to give Transitions just a single state... I wasn't sure what to call that single State since it doesn't really change, I'm trying out calling those types of states either "Value" or "State". Here it seems like State works.
+
+We'll also add `machinate` to the App:
+
+`yarn add machinate`
+
+and set it up.
+
+```jsx
+import { Machinate, States } from "machinate";
+
+const App = (
+   <Machinate scheme={scheme} initial={/* specify initial state */}>
+      <div>My app goes here</div>
+   </Machinate>
+)
+```
+
+Your app always needs an initial state to start off at. This initial state describes what domains to include initially, and what state each of them start off at. Let's create one for our case:
+
+```jsx
+const initial = {
+   "State": "ActiveStates",
+   "Externals": "List",
+   "Transitions": "State"
+}
+```
 
 
