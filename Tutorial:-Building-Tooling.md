@@ -87,3 +87,7 @@ I used styled-components to spruce up the app a bit and make it look closer to t
 
 Everything is still in the same single index.html file now and we have a lot of duplicated code with the boilerplate for Panes. Let's refactor a bit.
 
+[Sandbox: Refactored panes](https://codesandbox.io/s/0181l2q4x0)
+
+Cool, our index.js looks much slimmer and pertinent now! The new <Pane /> component will abstract the design details away 👍 
+
