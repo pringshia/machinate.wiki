@@ -23,9 +23,9 @@ For items 1 and 2, we notice that only one is visible at a time. Let's model tha
 
 ```jsx
 const scheme = {
-   "State": ["ActiveStates", "Watch"],
-   "Externals": ["List", "Blacklist"],
-   "Transitions": ["State"]
+   "StatesView": ["ActiveStates", "Watch"],
+   "ExternalsView": ["List", "Blacklist"],
+   "TransitionsView": ["State"]
 }
 ```
 
@@ -33,30 +33,45 @@ Some Machinate terminology, the keys in the object above are called the "domain"
 
 Naming these is kind of subjective. Defining them is also a bit of an art, not unlike deciding what is a Component in your React app and what isn't. Here I choose to give Transitions just a single state... I wasn't sure what to call that single State since it doesn't really change, I'm trying out calling those types of states either "Value" or "State". Here it seems like State works.
 
-We'll also add `machinate` to the App:
+While we're at it, let's also quickly set up the initial values for the domain. Your app always needs an initial state to start off at. This initial state describes what domains to include initially, and what state each of them start off at. Based on our mockup, it looks like "ActiveStates" and "List" are shown by default for StatesView and ExternalsView respectively. Let's code it up:
+
+```jsx
+const initial = {
+   "StatesView": "ActiveStates",
+   "ExternalsView": "List",
+   "TransitionsView": "State"
+}
+```
+
+Simple enough, no? Now let's get to the fun stuff.
+
+### Putting it all together
+
+First we'll add `machinate` to the App:
 
 `yarn add machinate`
 
-and set it up.
+and set it up in our app:
 
 ```jsx
 import { Machinate, States } from "machinate";
 
 const App = (
-   <Machinate scheme={scheme} initial={/* specify initial state */}>
-      <div>My app goes here</div>
+   <Machinate scheme={scheme} initial={initial}>
+      <States of="StatesView"
+         ActiveStates={() => <div>Active States</div>}
+         Watch={() => <div>Watch</div>}
+      />
    </Machinate>
 )
 ```
 
-Your app always needs an initial state to start off at. This initial state describes what domains to include initially, and what state each of them start off at. Let's create one for our case:
+Here we tell machinate via props what the scheme for our app is and where to start off the states for the app.
+We'll also use the `<States />` here to unlock the full power of machinate. Get used to this simple component as you'll be using it a lot.
 
-```jsx
-const initial = {
-   "State": "ActiveStates",
-   "Externals": "List",
-   "Transitions": "State"
-}
-```
+With the `<States />` component, you provide an `of` property that refers to a domain. Then we will define what the view should look like for each of the possible states of that domain, in this case StatesView. StatesView has two different possible states, "ActiveStates" and "Watch". This means that our component must implement two props for each of these states. The props are named after the state. If you leave one out, machinate will warn you at runtime! See the second link below for an example of this.
 
+This is good practice and enforces you to consider all parts of your applications states and describe behavior for all of them. 
 
+Here is what we have so far: 
+Here is machinate warning you if you leave one of the states out: 
