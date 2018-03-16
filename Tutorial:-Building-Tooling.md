@@ -91,3 +91,27 @@ Everything is still in the same single index.html file now and we have a lot of 
 
 Cool, our index.js looks much slimmer and pertinent now! The new `<Pane />` component will abstract the design details away 👍 
 
+### Integrating Machinate: Reading State
+
+First, let's get our tabs to light up when their state is active. Conveniently, Machinate provides an IsActive render prop component.
+
+We'll update our Pane.js with this.
+
+```jsx
+
+// BEFORE:
+<PaneNav>
+   {navigation.map(item => <NavItem key={item.text}>{item.text}</NavItem>)}
+</PaneNav>
+
+// AFTER:
+import { IsActive } from "machinate";
+<PaneNav>
+   {navigation.map(item => (
+      <IsActive state={item.state}>
+      { active => <NavItem className={active? "active" : ""} key={item.text}>{item.text}</NavItem>}
+      </IsActive>
+   ))}
+</PaneNav>
+
+```
