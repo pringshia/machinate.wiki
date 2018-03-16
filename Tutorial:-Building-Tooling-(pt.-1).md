@@ -25,7 +25,7 @@ For items 1 and 2, we notice that only one is visible at a time. Let's model tha
 const scheme = {
    "StatesView": ["ActiveStates", "Watch"],
    "ExternalsView": ["List", "Blacklist"],
-   "TransitionsView": ["State"]
+   "TransitionsView": ["List"]
 }
 ```
 
@@ -39,7 +39,7 @@ While we're at it, let's also quickly set up the initial values for the domain. 
 const initial = {
    "StatesView": "ActiveStates",
    "ExternalsView": "List",
-   "TransitionsView": "State"
+   "TransitionsView": "List"
 }
 ```
 
