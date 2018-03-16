@@ -151,7 +151,9 @@ This gives our Pane component a few additional props to work with. Let's pull in
 const Pane = ({ go, stretch, navigation, children }) => {
 ```
 
-Now we can add an onClick event handler on our NavItem, where we invoke `go` as a callback, and pass in the state to go to.
+Now we can add an `onClick` event handler on our `NavItem`, where we pass in `go` as a callback with the state to update the machine's state with. When this is invoked, the app will automatically navigate to the given state for the given domain, and de-activate the previous state.
+
+For example, if `go("ExternalsView.List")` is invoked, machinate will update the state of "ExternalsView" to become "List". If it was on "Blacklist" before, that state will automatically be deactivated, and your app will update accordingly. 
 
 ```jsx
 <NavItem
