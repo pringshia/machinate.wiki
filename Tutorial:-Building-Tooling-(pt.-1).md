@@ -6,7 +6,7 @@ This should be a fun experiment in [dogfooding](https://en.wikipedia.org/wiki/Ea
 
 *I'll be developing on Codesandbox and will have snapshots of my progress available to follow along.*
 
-## Deriving states
+## Initial Exercise: Deriving states
 
 Let's start with a mockup and [an empty Sandbox](https://codesandbox.io/s/k9x2v4xw83):
 
