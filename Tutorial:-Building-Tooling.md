@@ -112,7 +112,11 @@ import { IsActive } from "machinate";
 <PaneNav>
    {navigation.map(item => (
       <IsActive state={item.state}>
-      { active => <NavItem className={active? "active" : ""} key={item.text}>{item.text}</NavItem>}
+      { active => (
+         <NavItem className={active? "active" : ""} key={item.text}>
+            {item.text}
+         </NavItem>
+      )}
       </IsActive>
    ))}
 </PaneNav>
