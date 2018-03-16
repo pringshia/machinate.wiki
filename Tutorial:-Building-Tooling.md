@@ -69,10 +69,14 @@ const App = () => (
 Here we tell machinate via props what the scheme for our app is and where to start off the states for the app.
 We'll also use the `<States />` here to unlock the full power of machinate. Get used to this simple component as you'll be using it a lot.
 
-With the `<States />` component, you provide an `of` property that refers to a domain. Then we will define what the view should look like for each of the possible states of that domain, in this case StatesView. StatesView has two different possible states, "ActiveStates" and "Watch". This means that our component must implement two props for each of these states. The props are named after the state. If you leave one out, machinate will warn you at runtime! See the second link below for an example of this.
+With the `<States />` component, you provide an `of` property that refers to a domain. Then we will define what the view should look like for each of the possible states of that domain, in this case StatesView. StatesView has two different possible states, "ActiveStates" and "Watch". This means that our component must implement two props for each of these states. The props are named after the state. If you leave one out, machinate will warn you at runtime: 
+
+![Machinate warning you when state prop is missing](https://file-jczsvjatmi.now.sh/)
 
 This is good practice and enforces you to consider all parts of your applications states and describe behavior for all of them. 
 
-Here is what we have so far: [Basic set up](https://codesandbox.io/s/xlvkj3q71w)
+Here is what we have so far: [Basic set up](https://codesandbox.io/s/xlvkj3q71w). Notice how Machinate automatically displays what's in the ActiveStates prop since we set that in the initial state. Try playing around with the initial state and changing it to `StatesView: "Watch",`. Note how the app automatically reflects that change when it reloads.
 
-Here is machinate warning you if you leave one of the states out: 
+Here is machinate warning you if you leave one of the states out: [Missing state prop](https://codesandbox.io/s/k297jwvy5o)
+
+
