@@ -128,3 +128,36 @@ Great, now our active states are being shown in the UI properly!
 [Sandbox: Active states](https://codesandbox.io/s/zlz28kyorx)
 
 Try playing around with the initial state and seeing the UI update to reflect different active tabs.
+
+Integrating Machinate: Updating State
+
+To update the state of our app, we need to get access to the manipulator methods (e.g `transition`, `go`, `update`). There are different places where these methods are provided to us in our application. The easiest way to get access to these methods is to use the `withMachine` HoC.
+
+First in Pane.js, we'll import the `withMachine` HoC. We'll update our import statement to look like so:
+
+```jsx
+import { IsActive, withMachine } from "machinate";
+```
+
+Next, we'll wrap our Pane component where we export it with the HoC.
+
+```jsx
+export default withMachine(Pane);
+```
+
+This gives our Pane component a few additional props to work with. Let's pull in the `go` method.
+
+```jsx
+const Pane = ({ go, stretch, navigation, children }) => {
+```
+
+Now we can add an onClick event handler on our NavItem, where we invoke `go` as a callback, and pass in the state to go to.
+
+```jsx
+<NavItem
+   className={active ? "active" : ""}
+   onClick={go(item.state)}
+>
+```
+
+
