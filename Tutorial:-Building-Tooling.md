@@ -123,4 +123,6 @@ import { IsActive } from "machinate";
 
 ```
 
-Great, now our active states are being shown in the UI properly! [Sandbox: Active states](https://codesandbox.io/s/zlz28kyorx)
+Great, now our active states are being shown in the UI properly!
+[Sandbox: Active states](https://codesandbox.io/s/zlz28kyorx)
+Try playing around with the initial state and seeing the UI update to reflect different active tabs.
