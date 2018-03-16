@@ -101,11 +101,14 @@ We'll update our Pane.js with this.
 
 // BEFORE:
 <PaneNav>
-   {navigation.map(item => <NavItem key={item.text}>{item.text}</NavItem>)}
+   {navigation.map(item => (
+      <NavItem key={item.text}>{item.text}</NavItem>
+   )}
 </PaneNav>
 
 // AFTER:
 import { IsActive } from "machinate";
+
 <PaneNav>
    {navigation.map(item => (
       <IsActive state={item.state}>
