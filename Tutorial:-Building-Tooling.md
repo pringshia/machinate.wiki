@@ -95,7 +95,7 @@ Cool, our index.js looks much slimmer and pertinent now! The new `<Pane />` comp
 
 First, let's get our tabs to light up when their state is active. Conveniently, Machinate provides an IsActive render prop component.
 
-We'll update our Pane.js with this.
+We'll update our Pane.js to wrap our `<NavItem />` with the `<IsActive />` component, and use the `active` render prop to toggle a className of `.active`.
 
 ```jsx
 
