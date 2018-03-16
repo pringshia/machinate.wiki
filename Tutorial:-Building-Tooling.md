@@ -56,7 +56,7 @@ and set it up in our app:
 ```jsx
 import { Machinate, States } from "machinate";
 
-const App = (
+const App = () => (
    <Machinate scheme={scheme} initial={initial}>
       <States of="StatesView"
          ActiveStates={() => <div>Active States</div>}
