@@ -103,7 +103,7 @@ We'll update our Pane.js with this.
 <PaneNav>
    {navigation.map(item => (
       <NavItem key={item.text}>{item.text}</NavItem>
-   )}
+   ))}
 </PaneNav>
 
 // AFTER:
