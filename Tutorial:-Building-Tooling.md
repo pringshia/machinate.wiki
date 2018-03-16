@@ -122,3 +122,5 @@ import { IsActive } from "machinate";
 </PaneNav>
 
 ```
+
+Great, now our active states are being shown in the UI properly! [Sandbox: Active states](https://codesandbox.io/s/zlz28kyorx)
