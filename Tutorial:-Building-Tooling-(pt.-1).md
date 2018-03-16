@@ -162,4 +162,6 @@ For example, if `go("ExternalsView.List")` is invoked, machinate will update the
 >
 ```
 
+Voila! We now have functioning panels! [Sandbox: Functioning panels](https://codesandbox.io/s/wwvj991xn5)
 
+This concludes Part 1 of building tooling for Machinate using Machinate.
