@@ -79,4 +79,11 @@ Here is what we have so far: [Sandbox: Basic set up](https://codesandbox.io/s/xl
 
 Here is machinate warning you if you leave one of the states out: [Sandbox: Missing state prop](https://codesandbox.io/s/k297jwvy5o)
 
+### Making it look pretty
+
+I used styled-components to spruce up the app a bit and make it look closer to the mockups:
+
+[Sandbox: Add styling](https://codesandbox.io/s/132yvvn3jl)
+
+Everything is still in the same single index.html file now and we have a lot of duplicated code with the boilerplate for Panes. Let's refactor a bit.
 
